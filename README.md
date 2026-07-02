@@ -3,8 +3,8 @@
 
 Contexto e Objetivo:
 
-Este repositório foi criado como parte de uma atividade dentro do curso de Cybersegurança da plataforma de estudos DIO. A atividade consiste em iniciar uma interação no NotebookLM com um assunto de escolha pessoal para aprofundamento.
-O assunto que escolhi foi: "Cybersegurança e Engenharia Social", tema do curso que estou estudando na plataforma.
+Este repositório foi criado como parte de uma atividade dentro do curso de Cibersegurança da plataforma de estudos DIO. A atividade consiste em iniciar uma interação no NotebookLM com um assunto de escolha pessoal para aprofundamento.
+O assunto que escolhi foi: "Cibersegurança e Engenharia Social", tema do curso que estou estudando na plataforma.
 Visto que ainda não possuo um alto conhecimento no assunto, a ideia é me familiarizar com este, podendo assim me posicionar de forma mais realista e coerente sobre tal.
 
 ----------------------------------------------------------------------------------------------------------------------
